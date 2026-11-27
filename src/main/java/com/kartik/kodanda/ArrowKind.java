@@ -13,7 +13,7 @@ public enum ArrowKind {
     VARUNASTRA("Varunastra", 0x33CCFF, Fx.HEAL, 7),
     AGNEYASTRA("Agneyastra", 0xFF3311, Fx.FIRE, 6),
     VAYAVYASTRA("Vayavyastra", 0x55FF77, Fx.TORNADO, 120),
-    FLYING_OP("Flying OP", 0xFFE066, Fx.FLYING, 0),
+    FLYING("Flying OP", 0xFFE066, Fx.FLYING, 0),
     DANDACHAKRA("Dandachakra", 0x8B5A2B, Fx.CHAKRA, 6),
     DHARMACHAKRA("Dharmachakra", 0xFFE082, Fx.CHAKRA, 7, Fx.SHIELD, 8),
     KALACHAKRA("Kalachakra", 0x4B0082, Fx.CHAKRA, 8, Fx.DARK, 6),
